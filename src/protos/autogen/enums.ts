@@ -3698,6 +3698,17 @@ export namespace enums {
   }
 
   /**
+   * @name EuPoliticalAdvertisingStatusEnum.EuPoliticalAdvertisingStatus
+   * @link https://developers.google.com/google-ads/api/reference/rpc/v21/EuPoliticalAdvertisingStatusEnum.EuPoliticalAdvertisingStatus
+   */
+  export enum EuPoliticalAdvertisingStatus {
+    UNSPECIFIED = 0, // UNSPECIFIED
+    UNKNOWN = 1, // UNKNOWN
+    CONTAINS_EU_POLITICAL_ADVERTISING = 2, // CONTAINS_EU_POLITICAL_ADVERTISING
+    DOES_NOT_CONTAIN_EU_POLITICAL_ADVERTISING = 3, // DOES_NOT_CONTAIN_EU_POLITICAL_ADVERTISING
+  }
+
+  /**
    * @name ExperimentStatusEnum.ExperimentStatus
    * @link https://developers.google.com/google-ads/api/reference/rpc/v19/ExperimentStatusEnum.ExperimentStatus
    */
